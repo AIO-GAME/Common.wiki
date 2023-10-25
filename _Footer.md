@@ -2,8 +2,6 @@
 [🌥️ -> **_EHelper_** <- 🌥️](https://github.com/AIO-GAME/Common/wiki/EHelper) **|**
 [🌤️ -> **_RHelper_** <- 🌤️](https://github.com/AIO-GAME/Common/wiki/RHelper)
 
-[![Gem Version](https://badge.fury.io/rb/gollum.svg)](https://github.com/AIO-GAME/Common)
-![Build Status](https://github.com/gollum/gollum/actions/workflows/test.yaml/badge.svg)
-[![Cutting Edge Dependency Status](https://cuttingedge.onrender.com/github/gollum/gollum/svg 'Cutting Edge Dependency Status')](https://cuttingedge.onrender.com/github/gollum/gollum/info)
-[![Docker Pulls](https://img.shields.io/docker/pulls/gollumwiki/gollum)](https://github.com/AIO-GAME/Common)
+[![GitHub version](https://badge.fury.io/gh/AIO-GAME%2FCommon.svg)](https://badge.fury.io/gh/AIO-GAME%2FCommon)
+![GitHub Repo stars](https://img.shields.io/github/stars/AIO-GAME/Common?label=AIO%20Common%20Star&link=https%3A%2F%2Fgithub.com%2FAIO-GAME%2FCommon)
 [![Open Source Helpers](https://www.codetriage.com/aio-game/common/badges/users.svg)](https://www.codetriage.com/aio-game/common)
