@@ -4,6 +4,6 @@
 
 [![Gem Version](https://badge.fury.io/rb/gollum.svg)](https://github.com/AIO-GAME/Common)
 ![Build Status](https://github.com/gollum/gollum/actions/workflows/test.yaml/badge.svg)
-[![Open Source Helpers](https://www.codetriage.com/gollum/gollum/badges/users.svg)](https://github.com/AIO-GAME/Common)
 [![Cutting Edge Dependency Status](https://cuttingedge.onrender.com/github/gollum/gollum/svg 'Cutting Edge Dependency Status')](https://cuttingedge.onrender.com/github/gollum/gollum/info)
 [![Docker Pulls](https://img.shields.io/docker/pulls/gollumwiki/gollum)](https://github.com/AIO-GAME/Common)
+[![Open Source Helpers](https://www.codetriage.com/aio-game/common/badges/users.svg)](https://www.codetriage.com/aio-game/common)
