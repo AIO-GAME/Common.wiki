@@ -1,20 +1,18 @@
+## 📢 Thanks
 
-<p align="center">
-<a href="https://github.com/AIO-GAME/Common/wiki/AHelper">🌦️ -> AHelper <- 🌦️</a>
-<a href="https://github.com/AIO-GAME/Common/wiki/EHelper">🌦️ -> EHelper<- 🌦️</a>
-<a href="https://github.com/AIO-GAME/Common/wiki/RHelper">🌥️ -> RHelper<- 🌥️</a>
-<a href="https://github.com/AIO-GAME/Common/wiki/PrCourse">🌥️ -> PrCourse<- 🌥️</a>
-<a href="https://github.com/AIO-GAME/Common/wiki/Print">🌤️ -> Print<- 🌤️</a>
-<a href="https://github.com/AIO-GAME/Common/wiki/Ensure">🌤️ -> Ensure<- 🌤️</a>
-</p>
+Thank you for choosing our package. If this package helps you, please consider showing your support by adding a ⭐ to the
+repo.
 
-<p align="center">
-<a href="https://badge.fury.io/gh/AIO-GAME%2FCommon"><img src="https://badge.fury.io/gh/AIO-GAME%2FCommon.svg" /></a>
-<a href="https://github.com/AIO-Game/Common"><img src="https://img.shields.io/github/stars/AIO-GAME/Common?label=Star&link=https%3A%2F%2Fgithub.com%2FAIO-GAME%2FCommon" /></a>
-<a href="https://github.com/AIO-Game/Common"><img src="https://img.shields.io/github/license/AIO-Game/Common" /></a>
-<a href="https://github.com/AIO-Game/Common"><img src="https://img.shields.io/github/languages/code-size/AIO-Game/Common?label=size" /></a>
-<a href="https://github.com/AIO-Game/Common"><img src="https://img.shields.io/github/issues/AIO-GAME/Common" /></a>
-<a href="https://www.codetriage.com/aio-game/common"><img src="https://www.codetriage.com/aio-game/common/badges/users.svg" /></a>
-<a href="https://openupm.com/packages/com.aio.package/"><img src="https://img.shields.io/npm/v/com.aio.package?label=openupm&amp;registry_uri=https://package.openupm.com" /></a>
-</p>
+## ⭐ About
 
+This is a command line interface (CLI) package for Unity. It provides a set of commands and tools to enhance the
+efficiency of Unity development.
+
+## 🖥️ Requirements
+
+- Unity 2019.1 or later
+- .NET 6.0 or later
+
+## 🧰 Getting Started
+
+Please refer to the wiki for a step-by-step guide on how to get started with this package.
